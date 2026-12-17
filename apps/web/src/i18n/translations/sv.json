@@ -23518,5 +23518,8 @@
   ],
   "1d39176684bf17b3": "Det gick inte att infoga färdighetens instruktioner. Välj en fullständig, läsbar lokal färdighetsfil.",
   "215ec8bfe5df602c": "Infogar fortfarande färdighetens instruktioner i det här meddelandet.",
-  "3f03e263cdc77407": "Skicka igen när de visas i utkastet."
+  "3f03e263cdc77407": "Skicka igen när de visas i utkastet.",
+  "8a025e38cd64c5ea": "Det gick inte att öppna panelfönstret",
+  "e1869796bcbb47b1": "Flytta tillbaka panelen till huvudfönstret",
+  "f240b226d5a90ff6": "Öppna panelen i ett nytt fönster"
 }

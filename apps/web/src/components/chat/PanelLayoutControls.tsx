@@ -4,6 +4,8 @@ import {
   SquareMenuIcon,
   Maximize2Icon,
   Minimize2Icon,
+  SquareArrowOutDownLeftIcon,
+  SquareArrowOutUpRightIcon,
 } from "lucide-react";
 import { useGT } from "gt-react";
 import { memo, type ReactNode, useLayoutEffect, useRef } from "react";
@@ -202,6 +204,40 @@ export const RightPanelMaximizeControl = memo(function RightPanelMaximizeControl
         </Toggle>
       }
       label={tooltipLabel}
+      side="bottom"
+    />
+  );
+});
+
+/** Moves the right panel to a window of its own, or brings it back beside the chat. */
+export const RightPanelDetachControl = memo(function RightPanelDetachControl({
+  detached,
+  onToggle,
+}: {
+  detached: boolean;
+  onToggle: () => void;
+}) {
+  const gt = useGT();
+  const label = detached ? gt`Bring panel back to the main window` : gt`Open panel in a new window`;
+  return (
+    <SharedTooltipTrigger
+      render={
+        <Toggle
+          className="shrink-0 [-webkit-app-region:no-drag]"
+          pressed={detached}
+          onPressedChange={onToggle}
+          aria-label={label}
+          variant="ghost"
+          size="sm"
+        >
+          {detached ? (
+            <SquareArrowOutDownLeftIcon className="size-4" />
+          ) : (
+            <SquareArrowOutUpRightIcon className="size-4" />
+          )}
+        </Toggle>
+      }
+      label={label}
       side="bottom"
     />
   );

@@ -23681,5 +23681,8 @@
   ],
   "1d39176684bf17b3": "No se pudieron insertar las instrucciones de la habilidad. Elige un archivo de habilidad local completo y legible.",
   "215ec8bfe5df602c": "Aún se están insertando las instrucciones de la habilidad en este mensaje.",
-  "3f03e263cdc77407": "Vuelve a enviar cuando aparezcan en el borrador."
+  "3f03e263cdc77407": "Vuelve a enviar cuando aparezcan en el borrador.",
+  "8a025e38cd64c5ea": "No se pudo abrir la ventana del panel",
+  "e1869796bcbb47b1": "Devolver el panel a la ventana principal",
+  "f240b226d5a90ff6": "Abrir el panel en una ventana nueva"
 }
