@@ -267,6 +267,8 @@ export function WorkspaceTitlebarControls(props: {
   readonly maximized: boolean;
   readonly onToggleMaximized: () => void;
   readonly maximizeShortcutLabel: string | null;
+  /** Shown beside the maximize toggle while the panel is open. */
+  readonly detachControl?: ReactNode;
   readonly children: ReactNode;
 }) {
   const { rightPanelOpen, maximized } = props;
@@ -306,7 +308,7 @@ export function WorkspaceTitlebarControls(props: {
           aria-hidden={!props.rightPanelOpen}
           // Fading out on close would show it beside the thread details toggle that replaces it.
           className={cn(
-            "flex shrink-0",
+            "flex shrink-0 gap-1",
             props.rightPanelOpen &&
               props.animationsActive &&
               "motion-safe:transition-opacity motion-safe:duration-(--panel-animation-duration) motion-safe:ease-out",
@@ -316,6 +318,7 @@ export function WorkspaceTitlebarControls(props: {
           )}
           inert={!props.rightPanelOpen}
         >
+          {props.detachControl}
           <RightPanelMaximizeControl
             maximized={props.maximized}
             onToggle={props.onToggleMaximized}

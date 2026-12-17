@@ -4081,6 +4081,11 @@ export default function ChatView(props: ChatViewProps) {
       maximized={rightPanelMaximized}
       onToggleMaximized={toggleRightPanelMaximizedStable}
       maximizeShortcutLabel={rightPanelMaximizeShortcutLabel}
+      detachControl={
+        rightPanelPopoutSupported ? (
+          <RightPanelDetachControl detached={false} onToggle={detachRightPanel} />
+        ) : null
+      }
     >
       {panelToggleControls}
     </WorkspaceTitlebarControls>
